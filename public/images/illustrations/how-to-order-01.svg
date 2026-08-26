@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" className="w-full h-full">
+  <!-- Background glow circle -->
+  <circle cx="60" cy="60" r="54" fill="#FFFFE8" stroke="#FFD4D4" stroke-width="2"/>
+  <circle cx="60" cy="60" r="46" fill="#FFD4D4" fill-opacity="0.25"/>
+  
+  <!-- Flower bouquet wrapper -->
+  <path d="M45 55 L75 55 L65 92 C64 95 56 95 55 92 Z" fill="#FFFFE8" stroke="#AACB73" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M48 60 L72 60" stroke="#CDE990" stroke-width="1.5" stroke-dasharray="2 2"/>
+  
+  <!-- Ribbons -->
+  <path d="M55 75 C52 79 46 82 44 85 M65 75 C68 79 74 82 76 85" stroke="#FFD4D4" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="60" cy="74" r="3" fill="#FFD4D4" stroke="#2C3327" stroke-width="1"/>
+
+  <!-- Botanical leaves -->
+  <path d="M38 48 C36 40 44 36 50 42 C46 48 40 50 38 48 Z" fill="#CDE990" stroke="#AACB73" stroke-width="1.5"/>
+  <path d="M82 48 C84 40 76 36 70 42 C74 48 80 50 82 48 Z" fill="#CDE990" stroke="#AACB73" stroke-width="1.5"/>
+
+  <!-- Main flowers -->
+  <!-- Left Rose -->
+  <circle cx="48" cy="42" r="10" fill="#FFD4D4" stroke="#2C3327" stroke-width="1.5"/>
+  <path d="M45 42 C45 39 51 39 51 42 C51 45 46 45 47 43" stroke="#2C3327" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+
+  <!-- Right Lily / Peony -->
+  <circle cx="72" cy="42" r="10" fill="#FFFFE8" stroke="#2C3327" stroke-width="1.5"/>
+  <circle cx="72" cy="42" r="5" fill="#FFD4D4"/>
+
+  <!-- Center Grand Bloom -->
+  <circle cx="60" cy="34" r="13" fill="#FFD4D4" stroke="#2C3327" stroke-width="1.5"/>
+  <path d="M56 32 C56 28 64 28 64 32 C64 36 57 37 59 34" stroke="#2C3327" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+
+  <!-- Selection indicator / magnifying loupe accent -->
+  <circle cx="85" cy="78" r="14" fill="#FFFFE8" stroke="#AACB73" stroke-width="2.5"/>
+  <path d="M95 88 L104 97" stroke="#AACB73" stroke-width="3" stroke-linecap="round"/>
+  <!-- Checkmark inside lens -->
+  <path d="M79 78 L83 82 L91 74" stroke="#2C3327" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

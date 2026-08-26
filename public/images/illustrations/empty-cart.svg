@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none" className="w-full h-full">
+  <!-- Soft circular backdrop -->
+  <circle cx="80" cy="80" r="70" fill="#FFFFE8"/>
+  <circle cx="80" cy="80" r="56" fill="#FFD4D4" fill-opacity="0.3"/>
+
+  <!-- Minimal Ceramic Vase -->
+  <path d="M68 85 C64 95 56 105 58 116 C60 122 68 124 80 124 C92 124 100 122 102 116 C104 105 96 95 92 85 Z" fill="#FFFFFF" stroke="#2C3327" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Vase neck rim -->
+  <ellipse cx="80" cy="85" rx="12" ry="3.5" fill="#FFFFE8" stroke="#2C3327" stroke-width="2"/>
+
+  <!-- Single Delicate Blooming Lily / Flower Stem -->
+  <path d="M80 84 C80 65 74 50 72 38" stroke="#AACB73" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Side Leaves -->
+  <path d="M78 68 C88 64 94 70 88 76 C82 78 78 74 78 68 Z" fill="#CDE990" stroke="#2C3327" stroke-width="1.8"/>
+  <path d="M75 52 C65 48 60 54 66 60 C72 62 76 58 75 52 Z" fill="#CDE990" stroke="#2C3327" stroke-width="1.8"/>
+
+  <!-- Flower Bud & Petals -->
+  <g transform="translate(72, 38)">
+    <circle cx="0" cy="0" r="14" fill="#FFD4D4" stroke="#2C3327" stroke-width="2"/>
+    <path d="M-6 -2 C-6 -8 6 -8 6 -2 C6 4 -4 5 -2 1" stroke="#2C3327" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+    <circle cx="0" cy="0" r="4" fill="#FFFFE8"/>
+  </g>
+
+  <!-- Floating Falling Petal -->
+  <path d="M106 60 C112 56 116 62 110 68 C104 70 102 64 106 60 Z" fill="#FFD4D4" stroke="#2C3327" stroke-width="1.5"/>
+
+  <!-- Ground reflection / shadow line -->
+  <ellipse cx="80" cy="128" rx="30" ry="4" fill="#2C3327" fill-opacity="0.08"/>
+</svg>

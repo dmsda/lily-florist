@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 30" fill="none" className="w-full h-full">
+  <!-- Horizontal branching separator line -->
+  <path d="M20 15 L120 15 M180 15 L280 15" stroke="#AACB73" stroke-width="1.5" stroke-linecap="round"/>
+  
+  <!-- Left accent leaves -->
+  <path d="M60 15 C66 9 74 12 70 15 C74 18 66 21 60 15 Z" fill="#CDE990" stroke="#AACB73" stroke-width="1"/>
+  <path d="M240 15 C234 9 226 12 230 15 C226 18 234 21 240 15 Z" fill="#CDE990" stroke="#AACB73" stroke-width="1"/>
+
+  <!-- Center Botanical Bloom Motif -->
+  <circle cx="150" cy="15" r="7" fill="#FFD4D4" stroke="#2C3327" stroke-width="1.5"/>
+  <circle cx="150" cy="15" r="2.5" fill="#FFFFE8"/>
+  <!-- Orbiting delicate petals -->
+  <circle cx="138" cy="15" r="3" fill="#FFFFE8" stroke="#2C3327" stroke-width="1"/>
+  <circle cx="162" cy="15" r="3" fill="#FFFFE8" stroke="#2C3327" stroke-width="1"/>
+</svg>

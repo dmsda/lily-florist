@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" className="w-full h-full">
+  <!-- Organic botanical corner branch -->
+  <path d="M10 90 C10 40 40 10 90 10" stroke="#AACB73" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Leaves along curve -->
+  <path d="M20 70 C14 62 18 56 26 62 C26 70 22 72 20 70 Z" fill="#CDE990" stroke="#2C3327" stroke-width="1.2"/>
+  <path d="M32 50 C26 42 30 36 38 42 C38 50 34 52 32 50 Z" fill="#FFD4D4" stroke="#2C3327" stroke-width="1.2"/>
+  <path d="M50 32 C42 26 46 20 54 26 C54 34 50 36 50 32 Z" fill="#CDE990" stroke="#2C3327" stroke-width="1.2"/>
+  <path d="M70 20 C62 14 66 8 74 14 C74 22 70 24 70 20 Z" fill="#FFD4D4" stroke="#2C3327" stroke-width="1.2"/>
+
+  <!-- Petal florets -->
+  <circle cx="88" cy="12" r="3" fill="#FFD4D4" stroke="#2C3327" stroke-width="1"/>
+  <circle cx="12" cy="88" r="3" fill="#FFD4D4" stroke="#2C3327" stroke-width="1"/>
+</svg>

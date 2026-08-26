@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none" className="w-full h-full">
+  <!-- Backdrop -->
+  <circle cx="80" cy="80" r="70" fill="#FFFFE8"/>
+  <circle cx="80" cy="80" r="54" fill="#CDE990" fill-opacity="0.2"/>
+
+  <!-- Friendly curved nodding tulip / daisy stem -->
+  <path d="M80 115 C80 95 88 80 82 58" stroke="#AACB73" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Curious curved flower bloom -->
+  <g transform="translate(76, 52) rotate(-15)">
+    <!-- Petals -->
+    <ellipse cx="-8" cy="-6" rx="9" ry="6" fill="#FFD4D4" stroke="#2C3327" stroke-width="1.8"/>
+    <ellipse cx="8" cy="-6" rx="9" ry="6" fill="#FFD4D4" stroke="#2C3327" stroke-width="1.8"/>
+    <ellipse cx="0" cy="-12" rx="6" ry="10" fill="#FFFFFF" stroke="#2C3327" stroke-width="1.8"/>
+    <!-- Flower core -->
+    <circle cx="0" cy="-4" r="6" fill="#FFFFE8" stroke="#2C3327" stroke-width="1.5"/>
+  </g>
+
+  <!-- Curious Magnifying glass examining the flower -->
+  <circle cx="108" cy="92" r="18" fill="#FFFFFF" fill-opacity="0.85" stroke="#2C3327" stroke-width="2.5"/>
+  <path d="M121 105 L135 119" stroke="#2C3327" stroke-width="4" stroke-linecap="round"/>
+  <!-- Question mark inside lens -->
+  <path d="M104 88 C104 84 112 84 112 88 C112 92 108 93 108 96" stroke="#AACB73" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <circle cx="108" cy="100" r="1.5" fill="#AACB73"/>
+
+  <!-- Botanical leaves -->
+  <path d="M80 92 C68 88 64 96 70 102 C76 104 80 98 80 92 Z" fill="#CDE990" stroke="#2C3327" stroke-width="1.8"/>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none" className="w-full h-full">
+  <!-- Glowing celebration halo -->
+  <circle cx="80" cy="80" r="72" fill="#FFFFE8" stroke="#CDE990" stroke-width="2"/>
+  <circle cx="80" cy="80" r="58" fill="#FFD4D4" fill-opacity="0.35"/>
+
+  <!-- Botanical stems radiating -->
+  <path d="M50 48 C42 36 54 30 62 40 Z" fill="#CDE990" stroke="#AACB73" stroke-width="1.8"/>
+  <path d="M110 48 C118 36 106 30 98 40 Z" fill="#CDE990" stroke="#AACB73" stroke-width="1.8"/>
+  <path d="M80 30 C80 18 90 22 86 32 Z" fill="#AACB73" stroke="#2C3327" stroke-width="1.5"/>
+
+  <!-- Wrapped Bouquet -->
+  <path d="M60 68 L100 68 L88 120 C86 124 74 124 72 120 Z" fill="#FFFFFF" stroke="#2C3327" stroke-width="2.5" stroke-linejoin="round"/>
+  
+  <!-- Ribbon tie and tails -->
+  <path d="M70 94 C62 100 56 106 52 110 M90 94 C98 100 104 106 108 110" stroke="#FFD4D4" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="80" cy="94" r="5" fill="#FFD4D4" stroke="#2C3327" stroke-width="1.5"/>
+
+  <!-- Triple Blooming Bouquet Tops -->
+  <!-- Left Bloom (Cream) -->
+  <circle cx="62" cy="56" r="14" fill="#FFFFE8" stroke="#2C3327" stroke-width="2"/>
+  <circle cx="62" cy="56" r="6" fill="#CDE990"/>
+
+  <!-- Right Bloom (Pastel Pink) -->
+  <circle cx="98" cy="56" r="14" fill="#FFD4D4" stroke="#2C3327" stroke-width="2"/>
+  <circle cx="98" cy="56" r="6" fill="#FFFFFF"/>
+
+  <!-- Main Center Rose (Blush Pink) -->
+  <circle cx="80" cy="48" r="18" fill="#FFD4D4" stroke="#2C3327" stroke-width="2.2"/>
+  <path d="M74 46 C74 40 86 40 86 46 C86 52 76 54 78 49" stroke="#2C3327" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+  <circle cx="80" cy="48" r="4.5" fill="#FFFFE8"/>
+
+  <!-- Sparkle stars -->
+  <path d="M80 12 L83 6 L86 12 L92 15 L86 18 L83 24 L80 18 L74 15 Z" fill="#AACB73"/>
+  <path d="M34 40 L36 34 L38 40 L44 42 L38 44 L36 50 L34 44 L28 42 Z" fill="#FFD4D4"/>
+  <path d="M126 40 L128 34 L130 40 L136 42 L130 44 L128 50 L126 44 L120 42 Z" fill="#FFD4D4"/>
+  <path d="M120 90 L122 86 L124 90 L128 92 L124 94 L122 98 L120 94 L116 92 Z" fill="#CDE990"/>
+</svg>
